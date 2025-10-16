@@ -90,7 +90,7 @@ int	main(void)
 	const char	*s1 = "Hello World!";
 	const char	*set = "Hello World!";
 	
-	char	*r = ft_strtrim(s1, set);
+	char	*r = ft_strtrim(s1, NULL);
 	printf("Base: %s\nSet: %s\nResult: %s", s1, set, r);
 	free(r);
 }*/

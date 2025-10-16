@@ -56,14 +56,12 @@ static int	do_pos(char *r, int n, int i)
 char	*ft_itoa(int n)
 {
 	char	*r;
-	int		i;
 	int		d;
 
 	d = count_digits(n);
 	r = (char *)malloc((d + 1) * sizeof(char));
 	if (!r)
 		return (NULL);
-	i = 0;
 	if (n < 0)
 	{
 		r[0] = '-';
